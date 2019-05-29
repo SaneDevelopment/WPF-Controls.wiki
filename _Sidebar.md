@@ -1,9 +1,9 @@
 - [Home][Home]
 - Controls and Primitives
   - [Range Tracks][Range Tracks]
-  - [LabeledTickBar][LabeledTickBar]
+  - [Labeled TickBar][LabeledTickBar]
   - [Simple Range Sliders][Simple Range Sliders]
-  - [UncheckableRadioButton][UncheckableRadioButton]
+  - [Uncheckable RadioButton][UncheckableRadioButton]
   - [~~_GridSplitter_~~][GridSplitter]
   - [SaneDataGrid][SaneDataGrid]
   - [ZoomBar][ZoomBar]
@@ -11,8 +11,8 @@
   - [Visual Tree Extensions][Visual Tree Extensions]
   - [RoutedCommand Register Helpers][RoutedCommand Register Helpers]
   - [DependencyProperty Utilities][DependencyProperty Utilities]
-  - [ParameterizedCallMethodAction][ParameterizedCallMethodAction]
-  - [SupplementaryInteraction][SupplementaryInteraction]
+  - [Parameterized CallMethodAction][ParameterizedCallMethodAction]
+  - [Supplementary Interaction][SupplementaryInteraction]
   - [DateTimeCollection][DateTimeCollection]
 - [Goals and Bottlenecks][Goals and Bottlenecks]
 
