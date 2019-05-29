@@ -4,7 +4,7 @@
 
 Sometimes we need some new handy controls like [range slider][Simple Range Sliders] and [zoom bar][ZoomBar], which analogs exist only in prepaid form (such as [`Infragistics`][Infragistics] controls) or has no needed functionality.
 
-Sometimes we need a few enhancements over existing controls like [`SaneDataGrid`][SaneDataGrid] or [`ParameterizedCallMethodAction`][ParameterizedCallMethodAction] over`Microsoft.Expression.Interactivity.Core.CallMethodAction`.
+Sometimes we need a few enhancements over existing controls like [`SaneDataGrid`][SaneDataGrid] or [`ParameterizedCallMethodAction`][ParameterizedCallMethodAction] over `Microsoft.Expression.Interactivity.Core.CallMethodAction`.
 
 And sometimes we need a bug fix over existing component like a well known problem with WPF's [`GridSplitter`][GridSplitter].
 
