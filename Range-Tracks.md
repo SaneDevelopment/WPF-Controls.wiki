@@ -1,8 +1,11 @@
 `NumericRangeTrack` and `DateTimeRangeTrack` are control primitives similar to [`System.Windows.Controls.Primitives.Track`][Track], but have three thumbs instead of one.
 
 The Framework's Track scheme looks like this:
+
 ![Track on Slider](https://docs.microsoft.com/en-us/dotnet/media/trackonslider.png)
+
 `NumericRangeTrack`'s scheme is:
+
 [[/images/NumericRangeTrackScheme.png]]
 
 Uses as a control template for [`SimpleNumericRangeSlider`][Simple Range Sliders] and [`ZoomBar`][ZoomBar].
