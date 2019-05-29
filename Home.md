@@ -3,3 +3,7 @@
 # WPF-Controls
 
 `Sane Development WPF Controls Library` is free open source library that provides several useful WPF controls and utilities.
+
+
+[[/images/ZoomBar_with_OxyPlot.gif]]
+
