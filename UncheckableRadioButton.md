@@ -4,10 +4,12 @@ is a control similar to [`System.Windows.Controls.RadioButton`][RadioButton], bu
 Once [`RadioButton`][RadioButton] selected, it can't be never cleared by user. `UncheckableRadioButton` allows this.
 
 Ordinary radiobutton behaviour:
+
 [[/images/RadioButtonSample.gif]]
 
 
 `UncheckableRadioButton` behaviour:
+
 [[/images/UncheckableRadioButtonSample.gif]]
 
 
